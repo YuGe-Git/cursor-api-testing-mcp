@@ -1,0 +1,57 @@
+{
+  "name": "cursor-api-testing-mcp",
+  "version": "2.0.0",
+  "description": "简化版API测试MCP服务器 - 专为Cursor设计的API接口测试工具",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "api-testing-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "clean": "rm -rf dist",
+    "prepublish": "npm run clean && npm run build",
+    "package": "npm pack",
+    "release": "npm run build && npm publish"
+  },
+  "keywords": [
+    "mcp",
+    "api-testing",
+    "http-client",
+    "cursor",
+    "automation",
+    "rest-api",
+    "testing",
+    "modelcontextprotocol"
+  ],
+  "author": "Cursor API Testing Team",
+  "license": "MIT",
+  "homepage": "https://github.com/YuGe-Git/cursor-api-testing-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YuGe-Git/cursor-api-testing-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YuGe-Git/cursor-api-testing-mcp/issues"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.22.0",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0",
+    "tsx": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

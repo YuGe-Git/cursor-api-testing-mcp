@@ -1,0 +1,78 @@
+# 依赖包
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.cursor
+
+# 编译输出
+dist/
+build/
+*.tsbuildinfo
+
+# 打包文件
+*.tgz
+*.tar.gz
+
+# 环境变量
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 日志文件
+logs/
+*.log
+
+# 运行时数据
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage目录
+coverage/
+*.lcov
+
+# nyc测试覆盖率
+.nyc_output
+
+# IDE和编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统生成的文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Desktop.ini
+
+# 临时文件
+*.tmp
+*.temp
+
+# 测试文件
+test-results/
+*.test.js.map
+
+# 备份文件
+*.bak
+*.backup
+
+# 本地配置文件
+.env.local
+config.local.json
+
+# 调试文件
+debug.log
+error.log
